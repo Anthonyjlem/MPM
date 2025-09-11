@@ -1,5 +1,7 @@
 # MPM for Snow Simulation
 
+![mpm](https://github.com/user-attachments/assets/97caaa71-ebaa-4028-8ffc-8c1d9da73e75)
+
 ## Overview
 This is a reimplementation of A Material Point Method For Snow Simulation (https://disneyanimation.com/publications/a-material-point-method-for-snow-simulation/) in 2D using Python and Taichi Lang. The simulation is of two snow squares falling from the sky. They collide with each other and land on the floor. The snow is soft and its properties can be changed in main.py.
 
